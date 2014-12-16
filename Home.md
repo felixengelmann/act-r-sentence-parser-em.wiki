@@ -78,6 +78,8 @@ The script reads the files `fixations.txt` and `attachments.txt` that ACT-R has 
 ##### Experiment Analysis
 Run the R script `gg05-analysis.R` to generate plots that compare attachment times and reading times on the main verb and embedded verb for both sentence types. These can be compared to the data (self-paced reading) and model prediction in Lewis & Vasishth (2005).
 
+> For running the experiment analysis R code, you need to install the em2 package for computing eye-tracking measures, which can be downloaded here: http://cran.r-project.org/src/contrib/Archive/em2/.
+
 ##### Staub (2010)
 Test the model's eye movement predictions by simulating an eye-tracking experiment by Staub (2010): Additionally to the inflated reading times on the embedded verb in an object-relative clause, as also seen in Grodner & Gibson (2005), he found more first-pass regressions from the subject NP of an object-relative clause. This was interpreted as an effect of a general expectation for a subject-relative that has to be revised at this position. Run the experiment:
 
