@@ -75,6 +75,17 @@ The script reads the files `fixations.txt` and `attachments.txt` that ACT-R has 
 
 > You can also run this script after a single sentence presentation. Just remember to always delete the output files with `(delete-output)` before presenting a new sentence, because otherwise the plotted means will be a mixture of unrelated sentences.
 
+##### Experiment Analysis
+Run the R script `gg05-analysis.R` to generate plots that compare attachment times and reading times on the main verb and embedded verb for both sentence types. These can be compared to the data (self-paced reading) and model prediction in Lewis & Vasishth (2005).
+
+##### Staub (2010)
+Test the model's eye movement predictions by simulating an eye-tracking experiment by Staub (2010): Additionally to the inflated reading times on the embedded verb in an object-relative clause, as also seen in Grodner & Gibson (2005), he found more first-pass regressions from the subject NP of an object-relative clause. This was interpreted as an effect of a general expectation for a subject-relative that has to be revised at this position. Run the experiment:
+
+`> (rl)`  
+`> (re 'staub10 100)`  
+
+Then, run the R script `staub10-analysis.R`. It will save two plots in the output directory that show predicted first-pass regressions and first-fixation durations on the embedded NP, embedded verb, and main verb together with the empirical data.
+
 ---
 
 See the general README for more information on functions, parameters, and the file structure of the model.
