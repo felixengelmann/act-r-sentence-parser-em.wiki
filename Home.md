@@ -25,8 +25,8 @@ Alternatively, download the source:
 
  1. Download the act-r-sentence-parser-em and extract
  2. Start Lisp (If CCL is properly installed, it should start with `ccl` or `ccl64`)
- 3. If not already there, navigate to SentenceParser_Demo/LewisVasishth2005/ with the `cwd` command:  
-   `> (cwd „XXX/SentenceParser_Demo/LewisVasishth2005“)`
+ 3. If not already there, navigate to act-r-sentence-parser-em/LewisVasishth2005/ with the `cwd` command:  
+   `> (cwd „XXX/act-r-sentence-parser-em/LewisVasishth2005“)`
     - replace `XXX` by the rest of the path if necessary
  4. Make sure ACT-R recompiles all files when loading the next time:  
    `> (push :actr-recompile *features*)`  
