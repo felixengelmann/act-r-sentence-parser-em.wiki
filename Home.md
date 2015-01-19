@@ -73,7 +73,7 @@ Now, let’s delete the output files (in `LewisVasishth2005/output/`), reload th
 `> (rl)`  
 `> (re 'gg-exp1 60)`  
 
-Start R and run the script `demo-analysis.R`, which you find in the `output/` directory.
+Start R and run the script `quick-analysis.R`, which you find in the `output/` directory.
 The script reads the files `fixations.txt` and `attachments.txt` that ACT-R has created in the output directory. It will create plots showing the attachment durations, total fixation times for each word, and the eye movement scanpaths of some of the trials. The latter conveniently show the difference in regressions, refixations, and durations between subject- and object-relative clauses.
 
 > You can also run this script after a single sentence presentation. Just remember to always delete the output files with `(delete-output)` before presenting a new sentence, because otherwise the plotted means will be a mixture of unrelated sentences.
